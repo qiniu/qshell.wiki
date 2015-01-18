@@ -1,0 +1,39 @@
+#简介
+`rput`命令使用七牛支持的分片上传的方式来上传一个文件，一般文件大小较大的情况下，可以使用分片上传来有效地保证文件上传的成功。
+
+#格式
+```
+qshell rput <Bucket> <Key> <LocalFile> [MimeType]
+```
+#参数
+
+|参数名称|描述|可选参数|
+|---------|-----------------|----------|
+|Bucket|七牛空间名称，可以为公开空间或私有空间|N|
+|Key|文件保存在七牛空间的名称|N|
+|LocalFile|本地文件的路径|N|
+|MimeType|指定文件的MimeType|Y|
+
+#示例
+
+1.上传本地文件`/Users/jemy/Documents/qiniu.mp4`到空间`if-pbl`里面。
+
+```
+qshell rput if-pbl qiniu.mp4 /Users/jemy/Documents/qiniu.mp4
+```
+输出：
+```
+[Block 6=>93.75%], [Block 7=>70.31%], [Block 7=>70.31%], [Block 7=>70.31%]
+Put file /Users/jemy/Documents/qiniu.mp4 => if-pbl : qiniu.mp4 ( lhsawSRA9-0L8b0s-cXmojaMhGqn ) success!
+```
+
+2.上传本地文件`/Users/jemy/Documents/qiniu.mp4`到空间`if-pbl`里面，带前缀`2015/01/18/`，并且指定`MimeType`参数为`video/mp4`
+
+```
+qshell rput if-pbl 2015/01/18/qiniu.mp4 /Users/jemy/Documents/qiniu.mp4 video/mp4
+```
+输出：
+```
+[Block 6=>93.75%], [Block 6=>75.00%], [Block 6=>68.75%], [Block 7=>70.31%]
+Put file /Users/jemy/Documents/qiniu.mp4 => if-pbl : 2015/01/18/qiniu.mp4 ( lhsawSRA9-0L8b0s-cXmojaMhGqn ) success!
+```
