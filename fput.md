@@ -18,12 +18,22 @@ qshell fput <Bucket> <Key> <LocalFile> [MimeType]
 |MimeType|指定文件的MimeType|Y|
 
 #示例
-上传本地文件`/Users/jemy/Documents/qiniu.jpg`到空间`if-pbl`里面。
+1.上传本地文件`/Users/jemy/Documents/qiniu.jpg`到空间`if-pbl`里面。
+
 ```
 qshell fput if-pbl qiniu.jpg /Users/jemy/Documents/qiniu.jpg
 ```
-
 输出：
 ```
 Put file /Users/jemy/Documents/qiniu.jpg => if-pbl : qiniu.jpg ( FgkB8NQwCUZMhhjy5kt_jPXvVTZV ) success!
+```
+
+2.上传本地文件`/Users/jemy/Documents/qiniu.jpg`到空间`if-pbl`里面，带前缀`2015/01/18/`，并且指定`MimeType`参数为`image/jpg`
+
+```
+qshell fput if-pbl 2015/01/18/qiniu.jpg /Users/jemy/Documents/qiniu.jpg image/jpg
+```
+输出：
+```
+Put file /Users/jemy/Documents/qiniu.jpg => if-pbl : 2015/01/18/qiniu.jpg ( FgkB8NQwCUZMhhjy5kt_jPXvVTZV ) success!
 ```
