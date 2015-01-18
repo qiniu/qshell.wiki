@@ -1,0 +1,60 @@
+#简介
+`qupload`是用来将本地目录中的所有文件同步到七牛空间中的命令。
+有如下一些特点：
+
+1. 同步之前，本地路径中文件快照功能
+2. 同步过程中，记录下同步成功的文件位置，在被中止后，下次重新同步时，可以从中止处开始
+3. 同步过程的进度显示，可以看到当前同步的文件是所有文件中的第几个，以及同步进度百分比
+4. 同步完成后，使用七牛公开的list接口获取空间中的文件和本地快照比对，校验数据同步完整性
+
+#格式
+
+```
+qshell qupload [<PutThresoldInBytes>] <LocalUploadConfig>
+```
+
+#参数
+
+|参数名|描述|可选参数|
+|-----------|--------------------------|-----|
+|PutThresoldInBytes|这个是用来指定采用分片上传方式来上传文件的阀域，超过这个字节数量大小的文件将使用分片上传，该参数单位为字节(Byte)，如果不指定，程序默认文件大小超过1GB的时候对该文件采用分片上传。|Y|
+|LocalUploadConfig|数据同步的配置文件，该配置文件里面包含了一些诸如目标空间名称，AccessKey，SecretKey等信息，详情参考配置文件的讲解|N|
+
+#配置
+
+`qupload`功能需要配置文件的支持，配置文件的内容如下：
+
+```
+{
+    "src_dir"	:	"<LocalPath>",
+    "access_key":	"<Your AccessKey>",
+    "secret_key":	"<Your SecretKey>",
+    "bucket"	:	"<Bucket>",
+    "ignore_dir":	false,
+    "key_prefix":	"<Key Prefix>"
+}
+```
+
+|参数名|描述|可选参数|
+|-----------|------------|------------|
+|src_dir|本地同步路径，为全路径格式，程序将同步该目录下面所有的文件|N|
+|access_key|七牛账号对应的AccessKey|N|
+|secret_key|七牛账号对应的SecretKey|N|
+|bucket|同步数据的目标空间名称，可以为公开空间或私有空间|N|
+|ignore_dir|保存文件在七牛空间时，使用的文件名是否忽略本地路径，默认为false|Y|
+|key_prefix|在保存文件在七牛空间时，使用的文件名的前缀，默认为空字符串|Y|
+
+备注：
+
+1.所谓的`ignore_dir`的意思，举个例子，我们要同步目录`/Users/jemy/Temp`目录下的文件，该目录下的文件结构如下：
+```
+.
+├── f1
+│   └── world.txt
+└── hello.txt
+```
+如果我们忽略文件路径(ignore_dir=true)，那么保存在七牛空间中的文件名将是`world.txt`和`hello.txt`。如果不忽略文件路径(ignore_dir=false)，那么保存在七牛空间中的文件名将是`f1/world.txt`和`hello.txt`。
+
+2.如果指定`key_prefix`这个参数，那么程序将在本地的文件名前面加上这个字符串。这个`key_prefix`在`ignore_dir`的基础上生效，比如我们忽略文件路径(ignore_dir=true)的情况下，`key_prefix`指定为`2015/01/18/`，那么最终保存在七牛的文件名将是`2015/01/18/hello.txt`和`2015/01/18/world.txt`，如果我们不忽略文件路径(ignore_dir=false)的情况下，`key_prefix`指定为`2015/01/18/`，那么最终保存在七牛的文件名将是`2015/01/18/f1/world.txt`和`2015/01/18/hello.txt`。
+
+#示例
