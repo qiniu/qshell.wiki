@@ -21,5 +21,9 @@ qshell fput <Bucket> <Key> <LocalFile> [MimeType]
 上传本地文件`/Users/jemy/Documents/qiniu.jpg`到空间`if-pbl`里面。
 ```
 qshell fput if-pbl qiniu.jpg /Users/jemy/Documents/qiniu.jpg
+```
+
+输出：
+```
 Put file /Users/jemy/Documents/qiniu.jpg => if-pbl : qiniu.jpg ( FgkB8NQwCUZMhhjy5kt_jPXvVTZV ) success!
 ```
