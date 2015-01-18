@@ -16,9 +16,12 @@ qshell prefop 54afb7727823de40689dfaf1
 ```
 得到：
 ```
-Id:	54afb7727823de40689dfaf1
-Code:	0
-Desc:	The fop was completed successfully
+Id: 54afb7727823de40689dfaf1
+Code: 0
+Desc: The fop was completed successfully
+InputKey: qiniu_2.mp4
+Pipeline: 0.default
+Reqid: ffmpeg.-xYAAGehBjims7cT
 
 	Cmd:	avthumb/m3u8/preset/video_1000k
 	Code:	0
