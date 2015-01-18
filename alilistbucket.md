@@ -1,5 +1,5 @@
 #简介
-`alilistbucket`用来获取阿里云OSS空间中的文件列表。
+`alilistbucket`用来获取阿里云OSS空间中的文件列表。该文件列表和`qrsync`工具需要的文件列表格式相同，可以直接用`qrsync`根据这个文件列表来从阿里云OSS同步数据到七牛。
 #格式
 ```
 qshell alilistbucket <DataCenter> <Bucket> <AccessKeyId> <AccessKeySecret> [Prefix] <ListBucketResultFile>
