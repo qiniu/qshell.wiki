@@ -58,3 +58,36 @@ qshell qupload [<PutThresoldInBytes>] <LocalUploadConfig>
 2.如果指定`key_prefix`这个参数，那么程序将在本地的文件名前面加上这个字符串。这个`key_prefix`在`ignore_dir`的基础上生效，比如我们忽略文件路径(ignore_dir=true)的情况下，`key_prefix`指定为`2015/01/18/`，那么最终保存在七牛的文件名将是`2015/01/18/hello.txt`和`2015/01/18/world.txt`，如果我们不忽略文件路径(ignore_dir=false)的情况下，`key_prefix`指定为`2015/01/18/`，那么最终保存在七牛的文件名将是`2015/01/18/f1/world.txt`和`2015/01/18/hello.txt`。
 
 #示例
+
+我们就把刚刚所示的`/Users/jemy/Temp7`目录下面的文件同步到七牛。配置文件如下：
+
+```
+{
+	"src_dir" 	:	"/Users/jemy/Temp7",
+	"access_key" 	:	"ELUs327kxVPJrGCXqWae9yioc0xYZyrIpbM6Wh6x",
+	"secret_key"	:	"LVzZY2SqOQ_I_kM1n00ygACVBArDvOWtiLkDtKip",
+	"bucket"	:	"if-pbl",
+	"ignore_dir"	:	true,
+	"key_prefix"	:	"2015/01/18/x/"
+}
+```
+
+使用命令：
+```
+qshell qupload qupload_tmp7.conf
+```
+
+输出如下：
+```
+Uploading /Users/jemy/Temp7/hello.txt => 2015/01/18/x/hello.txt (2/2, 100%) ...
+Upload done!
+Listing bucket...
+Checking data integrity...
+All Uploaded!
+```
+
+最终空间里面的文件列表如下：
+```
+2015/01/18/x/hello.txt	text/plain	2015-01-18 23:42:20	0 B
+2015/01/18/x/world.txt  text/plain	2015-01-18 23:42:20	0 B
+```
