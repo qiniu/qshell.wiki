@@ -32,7 +32,7 @@ qshell qupload [<PutThresoldInBytes>] <LocalUploadConfig>
     "bucket"	:	"<Bucket>",
     "ignore_dir":	false,
     "key_prefix":	"<Key Prefix>",
-    "overwrite" :       false
+    "overwrite" :	false
 }
 ```
 
