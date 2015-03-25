@@ -30,6 +30,7 @@ qshell checkqrsync <DirCacheResultFile> <ListBucketResultFile> <IgnoreLocalDir> 
 ```
 
 1.`IgnoreLocalDir=true` && `Prefix=""`，同步结果：
+
 |本地路径|云端文件名|
 |----------|--------------|
 |1.jpg|1.jpg|
@@ -40,6 +41,7 @@ qshell checkqrsync <DirCacheResultFile> <ListBucketResultFile> <IgnoreLocalDir> 
 |yyy.jpg|yyy.jpg|
 
 2.`IgnoreLocalDir=true` && `Prefix="2015/03/25/"`，同步结果：
+
 |本地路径|云端文件名|
 |----------|--------------|
 |1.jpg|2015/03/25/1.jpg|
@@ -50,6 +52,7 @@ qshell checkqrsync <DirCacheResultFile> <ListBucketResultFile> <IgnoreLocalDir> 
 |yyy.jpg|2015/03/25/yyy.jpg|
 
 3.`IgnoreLocalDir=false` && `Prefix=""`，同步结果：
+
 |本地路径|云端文件名|
 |----------|--------------|
 |1.jpg|1.jpg|
@@ -60,6 +63,7 @@ qshell checkqrsync <DirCacheResultFile> <ListBucketResultFile> <IgnoreLocalDir> 
 |yyy.jpg|yyy.jpg|
 
 2.`IgnoreLocalDir=false` && `Prefix="2015/03/25/"`，同步结果：
+
 |本地路径|云端文件名|
 |----------|--------------|
 |1.jpg|2015/03/25/1.jpg|
