@@ -62,7 +62,7 @@ qshell checkqrsync <DirCacheResultFile> <ListBucketResultFile> <IgnoreLocalDir> 
 |demo-x/xxx.jpg|demo-x/xxx.jpg|
 |yyy.jpg|yyy.jpg|
 
-2.`IgnoreLocalDir=false` && `Prefix="2015/03/25/"`，同步结果：
+4.`IgnoreLocalDir=false` && `Prefix="2015/03/25/"`，同步结果：
 
 |本地路径|云端文件名|
 |----------|--------------|
