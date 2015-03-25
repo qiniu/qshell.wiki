@@ -11,7 +11,7 @@ qshell checkqrsync <DirCacheResultFile> <ListBucketResultFile> <IgnoreLocalDir> 
 |---------------------|------------|-----------|
 |DirCacheResultFile|本地同步目录的文件列表，可以通过`dircache`命令获得本地文件列表|N|
 |ListBucketResultFile|云端拉取的文件列表，可以通过`listbucket`命令获得云端文件列表|N|
-|IgnoreLocalDir|同步过程中是否忽略路径，详解看备注，该参数可以结合`Prefix`使用来重命名云端文件。|N|
+|IgnoreLocalDir|同步过程中是否忽略路径，详解看备注，该参数可以结合`Prefix`使用来命名保存着云端的文件名字。|N|
 |Prefix|本地文件存储在云端的名称前缀，该参数默认为空字符串|Y|
 
 备注：
