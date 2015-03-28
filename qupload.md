@@ -9,8 +9,14 @@
 
 #格式
 
+版本 v1.3.6 之前：
 ```
 qshell qupload [<PutThresoldInBytes>] <LocalUploadConfig>
+```
+
+版本 v1.3.7 之前：
+```
+qshell qupload [<ThreadCount>] <LocalUploadConfig>
 ```
 
 #参数
@@ -18,6 +24,7 @@ qshell qupload [<PutThresoldInBytes>] <LocalUploadConfig>
 |参数名|描述|可选参数|
 |-----------|--------------------------|-----|
 |PutThresoldInBytes|这个是用来指定采用分片上传方式来上传文件的阀域，超过这个字节数量大小的文件将使用分片上传，该参数单位为字节(Byte)，如果不指定，程序默认文件大小超过1GB的时候对该文件采用分片上传。|Y|
+|ThreadCount|并发上传的协程数量|Y|
 |LocalUploadConfig|数据同步的配置文件，该配置文件里面包含了一些诸如目标空间名称，AccessKey，SecretKey等信息，详情参考配置文件的讲解|N|
 
 #配置
