@@ -14,7 +14,7 @@
 qshell qupload [<PutThresoldInBytes>] <LocalUploadConfig>
 ```
 
-版本 v1.3.7 之前：
+版本 v1.3.7 以后：
 ```
 qshell qupload [<ThreadCount>] <LocalUploadConfig>
 ```
