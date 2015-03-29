@@ -17,6 +17,7 @@ qshell [-d] privateurl <PublicUrl> [<Deadline>]
 2. `Deadline`参数是一个单位为秒的Unix时间戳，可以使用`d2ts`命令生成。
 
 #示例
+
 1.普通私有资源外链
 ```
 $ qshell privateurl 'http://if-pri.qiniudn.com/beiyi.jpg'
