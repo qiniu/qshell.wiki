@@ -13,6 +13,7 @@ qshell [-d] privateurl <PublicUrl> [<Deadline>]
 |Deadline|授权截至时间戳，单位秒|Y|
 
 备注：
+
 1. `Deadline`参数可以不指定，默认生成只有一个小时有效期的私有资源访问外链。
 2. `Deadline`参数是一个单位为秒的Unix时间戳，可以使用`d2ts`命令生成。
 
