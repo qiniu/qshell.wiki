@@ -4,7 +4,7 @@
 #格式
 
 ```
-qshell [-d] qetag <LocalFilePath>
+qshell qetag <LocalFilePath>
 ```
 
 #参数
