@@ -18,7 +18,7 @@ qshell batchchgm <Bucket> <KeyMimeMapFile>
 data/2015/02/01/bg.png	image/png
 data/2015/02/01/pig.jpg	image/jpeg
 ```
-在上面的列表中，`data/2015/02/01/bg.png`的新mimeType就是`image/png`，诸如此类。
+在上面的列表中，`data/2015/02/01/bg.png`的新MimeType就是`image/png`，诸如此类。
 把上面的内容保存在文件`tochange.txt`中，然后使用如下的命令：
 ```
 $ qshell batchchgm if-pbl tochange.txt
