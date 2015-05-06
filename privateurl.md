@@ -22,10 +22,17 @@ qshell privateurl <PublicUrl> [<Deadline>]
 1.普通私有资源外链
 ```
 $ qshell privateurl 'http://if-pri.qiniudn.com/beiyi.jpg'
-http://if-pri.qiniudn.com/beiyi.jpg?e=1427613277&token=HCALkwxJcWd_8UlXCb6QWdA-pEZj1FXXSK0G1lMr:KrDZg1MGOmntVm5Hueny8l3JNjc=
+```
+结果：
+```
+http://if-pri.qiniudn.com/beiyi.jpg?e=1427613277&token=HCALkwxJcWd_8UlXCb6QWdA-
+pEZj1FXXSK0G1lMr:KrDZg1MGOmntVm5Hueny8l3JNjc=
 ```
 2.带`fop`私有资源外链
 ```
 $ qshell privateurl 'http://if-pri.qiniudn.com/beiyi.jpg?imageView2/0/w/600'
+```
+结果：
+```
 http://if-pri.qiniudn.com/beiyi.jpg?imageView2/0/w/600&e=1427613524&token=HCALkwxJcWd_8UlXCb6QWdA-pEZj1FXXSK0G1lMr:QzpohkbhnndlKFA2-YRGieVgGPE=
 ```
