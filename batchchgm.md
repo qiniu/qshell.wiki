@@ -9,7 +9,7 @@ qshell batchchgm <Bucket> <KeyMimeMapFile>
 |参数名|描述|
 |---------|-----------|
 |Bucket|空间名，可以为公开空间或私有空间|
-|KeyMimeMapFile|文件名称和新的MimeType对的列表，每一行是`key\tmimeType`格式。|
+|KeyMimeMapFile|文件名称和新的MimeType对的列表，每一行是`Key\tNewMimeType`格式。|
 
 #示例
 比如我们要将空间`if-pbl`中的一些文件的MimeType修改为新的值。
