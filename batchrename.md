@@ -20,6 +20,6 @@ qshell batchrename <Bucket> <OldNewKeyMapFile>
 上面，我们将`2015/03/22/qiniu.png`重命名为`test/qiniu.png`，诸如此类。
 把这个内容保存到文件`torename.txt`中，然后使用如下的命令：
 ```
-$qshell batchrename if-pbl torename.txt
+$ qshell batchrename if-pbl torename.txt
 ```
 就可以将所有的文件进行重命名了。
