@@ -8,8 +8,8 @@ qshell batchmove <SrcBucket> <DestBucket> <SrcDestKeyMapFile>
 
 |参数名|描述|
 |---------|-----------|
-|SrcBucket|空间名，可以为公开空间或私有空间|
-|DestBucket|空间名，可以为公开空间或私有空间|
+|SrcBucket|原空间名，可以为公开空间或私有空间|
+|DestBucket|目标空间名，可以为公开空间或私有空间|
 |SrcDestKeyMapFile|原文件名和目标文件名对的列表，如果你希望目标文件名和原文件名相同的话，也可以不指定目标文件名，那么这一行就是只有原文件名即可。每行的原文件名和目标文件名之间用`\t`分隔。|
 
 #示例
