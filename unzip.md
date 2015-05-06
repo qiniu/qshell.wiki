@@ -3,7 +3,7 @@
 
 #格式
 ```
-qshell [-d] unzip <QiniuZipFilePath> [<UnzipToDir>]
+qshell unzip <QiniuZipFilePath> [<UnzipToDir>]
 ```
 
 #参数
