@@ -3,7 +3,7 @@
 
 #格式
 ```
-qshell [-d] prefetch <Bucket> <Key>
+qshell prefetch <Bucket> <Key>
 ```
 #参数
 
