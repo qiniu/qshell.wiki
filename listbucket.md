@@ -20,7 +20,7 @@ qshell listbucket if-pbl if-pbl.list.txt
 
 2.获取空间`if-pbl`里面的以`2014/10/07/`为前缀的文件列表：
 ```
-qshell listbucket if-pbl "2014/10/07/" if-pbl.prefix.list.txt
+qshell listbucket if-pbl '2014/10/07/' if-pbl.prefix.list.txt
 ```
 
 获取的文件列表组织格式如下：
