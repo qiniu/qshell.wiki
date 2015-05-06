@@ -25,3 +25,22 @@ $ qshell saveas 'http://if-pbl.qiniudn.com/qiniu.png?imageView2/0/format/jpg' 'i
 http://if-pbl.qiniudn.com/qiniu.png?imageView2/0/format/jpg|saveas/aWYtcGJsOnFpbml1XzEuanBn/sign/TQt-iplt8zbK3LEHMjNYyhh6PzxkbelZFRMl10MM:Rits4ikIlxTig5h0N3jAPbGdmmQ=
 ```
 从上面的结果看，该命令自动为外链加上了saveas参数并且做了签名。
+
+2.上面的例子是针对公开空间的，那么私有空间中的文件该如何处理呢？其实还是一样的。对于私有空间`if-pri`里面的文件`qiniu.png`，我们一样按照上面的方法先生成公开的访问外链：
+```
+$ qshell saveas 'http://if-pri.qiniudn.com/qiniu.png?imageView2/0/format/jpg' 'if-pri' 'qiniu_1.jpg'
+```
+得到：
+```
+http://if-pri.qiniudn.com/qiniu.png?imageView2/0/format/jpg|saveas/aWYtcHJpOnFpbml1XzEuanBn/sign/TQt-iplt8zbK3LEHMjNYyhh6PzxkbelZFRMl10MM:IM_TqyMu3rSRLuhgP3maTktRjPw=
+```
+但是上面的外链是无法直接访问的，我们还需要对这个外链进行私有空间访问的授权，使用`privateurl`命令。
+```
+$ qshell privateurl 'http://if-pri.qiniudn.com/qiniu.png?imageView2/0/format/jpg|saveas/aWYtcHJpOnFpbml1XzEuanBn/sign/TQt-iplt8zbK3LEHMjNYyhh6PzxkbelZFRMl10MM:IM_TqyMu3rSRLuhgP3maTktRjPw='
+```
+得到最终可以访问的链接：
+```
+http://if-pri.qiniudn.com/qiniu.png?imageView2/0/format/jpg|saveas/aWYtcHJpOnFpbml1XzEuanBn/sign/TQt-iplt8zbK3LEHMjNYyhh6PzxkbelZFRMl10MM:IM_TqyMu3rSRLuhgP3maTktRjPw=&e=1430898125&token=TQt-iplt8zbK3LEHMjNYyhh6PzxkbelZFRMl10MM:nyLNxkJLSj2Z0-Ht-WIiISrMX1Y=
+```
+
+看上去好复杂啊。😄
