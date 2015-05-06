@@ -81,9 +81,6 @@ qshell qupload qupload_tmp7.conf
 ```
 Uploading /Users/jemy/Temp7/hello.txt => 2015/01/18/x/hello.txt (2/2, 100%) ...
 Upload done!
-Listing bucket...
-Checking data integrity...
-All Uploaded!
 ```
 
 最终空间里面的文件列表如下：
