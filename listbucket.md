@@ -10,7 +10,7 @@ qshell listbucket <Bucket> [<Prefix>] <ListBucketResultFile>
 |------|------|----|
 |Bucket|空间名称，可以为私有空间或者公开空间名称|N|
 |Prefix|七牛空间中文件名的前缀|Y|
-|ListBucketResultFile|获取的文件列表的保存目录|N|
+|ListBucketResultFile|获取的文件列表保存在本地的文件名|N|
 
 #示例
 1.获取空间`if-pbl`里面的所有文件列表：
