@@ -1,5 +1,5 @@
 #简介
-`stat指令根据七牛的公开API [stat](http://developer.qiniu.com/docs/v6/api/reference/rs/stat.html) 来获取空间中的一个文件的基本信息，包括文件的名称，保存的时间，hash值，文件的大小和MimeType。
+`stat`指令根据七牛的公开API [stat](http://developer.qiniu.com/docs/v6/api/reference/rs/stat.html) 来获取空间中的一个文件的基本信息，包括文件的名称，保存的时间，hash值，文件的大小和MimeType。
 
 #格式
 ```
