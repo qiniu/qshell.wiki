@@ -3,7 +3,7 @@
 
 #格式
 ```
-qshell [-d] privateurl <PublicUrl> [<Deadline>]
+qshell privateurl <PublicUrl> [<Deadline>]
 ```
 
 #参数
