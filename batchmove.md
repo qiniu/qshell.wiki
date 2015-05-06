@@ -21,7 +21,6 @@ data/2015/02/01/pig.jpg
 然后使用如下命令：
 ```
 $ qshell batchmove if-pbl if-pri tomove.txt
-All Moved!
 ```
 那么上面的文件就以和原来相同的文件名从`if-pbl`移动到`if-pri`了。
 
