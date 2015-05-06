@@ -1,9 +1,9 @@
 #简介
-`stat`指令根据七牛的公开API [stat](http://developer.qiniu.com/docs/v6/api/reference/rs/stat.html) 来获取七牛空间中一个文件的基本信息，这些信息包括，文件名称，文件的hash，文件的大小，上传时间，MimeType类型。
+`chgm`指令根据七牛的公开API [chgm](http://developer.qiniu.com/docs/v6/api/reference/rs/chgm.html) 来为空间中的一个文件修改MimeType。
 
 #格式
 ```
-qshell stat <Bucket> <Key>
+qshell chgm <Bucket> <Key> <NewMimeType>
 ```
 #参数
 
@@ -11,19 +11,26 @@ qshell stat <Bucket> <Key>
 |-----|-----|
 |Bucket|空间名称，可以为公开空间或者私有空间|
 |Key|空间中的文件名|
+|NewMimeType|给文件指定的新的MimeType|
 
 #示例
-获取`qdisk`空间里面的`qshell v1.2.1.zip`的基本信息：
-```
- qshell stat qdisk "qshell v1.2.1.zip"
-```
+修改`if-pbl`空间中`qiniu.png`图片的MimeType为`image/jpeg`
 
-输出：
 ```
-Bucket:             qdisk
-Key:                qshell v1.2.1.zip
-Hash:               lnvnHT8wtnCVNewLRaxcxiiuV_Lu
-Fsize:              14500791
-PutTime:            14216353338408090
-MimeType:           application/zip
+$qshell chgm if-pbl qiniu.png image/jpeg
 ```
+修改完成，我们检查一下文件的MimeType：
+
+```
+$qshell stat if-pbl qiniu.png
+```
+输出
+```
+Bucket:             if-pbl
+Key:                qiniu.png
+Hash:               FrUHIqhkDDd77-AtiDcOwi94YIeM
+Fsize:              5331
+PutTime:            14285516077733591
+MimeType:           image/jpeg
+```
+我们发现，文件的MimeType已经被修改为`image/jpeg`。
