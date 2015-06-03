@@ -27,6 +27,7 @@ qshell qupload [<ThreadCount>] <LocalUploadConfig>
     "src_dir"	:	"<LocalPath>",
     "access_key":	"<Your AccessKey>",
     "secret_key":	"<Your SecretKey>",
+    "up_host"   :       "<Upload Host>",
     "bucket"	:	"<Bucket>",
     "ignore_dir":	false,
     "key_prefix":	"<Key Prefix>",
@@ -39,6 +40,7 @@ qshell qupload [<ThreadCount>] <LocalUploadConfig>
 |src_dir|本地同步路径，为全路径格式，程序将同步该目录下面所有的文件|N|
 |access_key|七牛账号对应的AccessKey|N|
 |secret_key|七牛账号对应的SecretKey|N|
+|up_host|上传域名，可选设置，默认为 http://upload.qiniu.com|Y|
 |bucket|同步数据的目标空间名称，可以为公开空间或私有空间|N|
 |ignore_dir|保存文件在七牛空间时，使用的文件名是否忽略本地路径，默认为false|Y|
 |key_prefix|在保存文件在七牛空间时，使用的文件名的前缀，默认为空字符串|Y|
