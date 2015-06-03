@@ -27,7 +27,7 @@ qshell qupload [<ThreadCount>] <LocalUploadConfig>
     "src_dir"	:	"<LocalPath>",
     "access_key":	"<Your AccessKey>",
     "secret_key":	"<Your SecretKey>",
-    "up_host"   :    "<Upload Host>",
+    "up_host"   :   "<Upload Host>",
     "bucket"	:	"<Bucket>",
     "ignore_dir":	false,
     "key_prefix":	"<Key Prefix>",
