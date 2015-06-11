@@ -31,7 +31,8 @@ qshell qupload [<ThreadCount>] <LocalUploadConfig>
     "up_host"   :   "<Upload Host>",
     "ignore_dir":	false,
     "key_prefix":	"<Key Prefix>",
-    "overwrite" :	false
+    "overwrite" :	false,
+    "check_exists" :    false
 }
 ```
 
@@ -45,6 +46,7 @@ qshell qupload [<ThreadCount>] <LocalUploadConfig>
 |ignore_dir|保存文件在七牛空间时，使用的文件名是否忽略本地路径，默认为false|Y|
 |key_prefix|在保存文件在七牛空间时，使用的文件名的前缀，默认为空字符串|Y|
 |overwrite|是否覆盖空间中已有的同名文件，默认不覆盖。|Y|
+|check_exists|每个文件上传之前是否检查空间中是否存在同名文件，默认为false，不检查|Y|
 
 备注：
 
