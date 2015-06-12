@@ -93,6 +93,8 @@ Upload done!
 2015/01/18/x/world.txt  text/plain	2015-01-18 23:42:20	0 B
 ```
 
+---
+
 如果是在windows下面同步文件，那么配置文件可以这样写：
 
 ```
