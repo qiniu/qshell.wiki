@@ -92,3 +92,20 @@ Upload done!
 2015/01/18/x/hello.txt	text/plain	2015-01-18 23:42:20	0 B
 2015/01/18/x/world.txt  text/plain	2015-01-18 23:42:20	0 B
 ```
+
+如果是在windows下面同步文件，那么配置文件可以这样写：
+
+```
+{
+    "src_dir"		:	"C:\\Users\\jemy\\Documents\\qfrog",
+    "access_key"	:	"ELUs327kxVPJrGCXqWae9yioc0xYZyrIpbM6Wh6x",
+    "secret_key"	:	"LVzZY2SqOQ_I_kM1n00ygACVBArDvOWtiLkDtKip",
+    "up_host"		:	"http://up.qiniu.com",
+    "bucket"		:	"if-pbl",
+    "ignore_dir"	:	false,
+    "overwrite"		:	false,
+    "check_exists"	:	false
+}
+```
+
+注意上面的`src_dir`的写法。
