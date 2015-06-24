@@ -3,7 +3,7 @@
 
 #格式
 ```
-qshell rput <Bucket> <Key> <LocalFile> [MimeType]
+qshell rput <Bucket> <Key> <LocalFile> [MimeType] [UpHost]
 ```
 #参数
 
@@ -13,6 +13,7 @@ qshell rput <Bucket> <Key> <LocalFile> [MimeType]
 |Key|文件保存在七牛空间的名称|N|
 |LocalFile|本地文件的路径|N|
 |MimeType|指定文件的MimeType|Y|
+|UpHost|上传入口地址，默认http://upload.qiniu.com|Y|
 
 #示例
 
