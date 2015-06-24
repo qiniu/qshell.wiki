@@ -5,7 +5,7 @@
 #格式
 
 ```
-qshell fput <Bucket> <Key> <LocalFile> [MimeType]
+qshell fput <Bucket> <Key> <LocalFile> [MimeType] [UpHost]
 ```
 
 #参数
@@ -16,6 +16,7 @@ qshell fput <Bucket> <Key> <LocalFile> [MimeType]
 |Key|文件保存在七牛空间的名称|N|
 |LocalFile|本地文件的路径|N|
 |MimeType|指定文件的MimeType|Y|
+|UpHost|上传入口地址，默认http://upload.qiniu.com|Y|
 
 #示例
 1.上传本地文件`/Users/jemy/Documents/qiniu.jpg`到空间`if-pbl`里面。
