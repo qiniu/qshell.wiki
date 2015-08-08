@@ -22,7 +22,8 @@ qshell qdownload [<ThreadCount>] <LocalDownloadConfig>
 	"access_key"	:	"<Your AccessKey>",
 	"secret_key"	:	"<Your SecretKey>",
 	"is_private"	:	false,
-	"prefix"	:	"_logs/"
+	"prefix"	:	"",
+        "suffix"        :       ""
 }
 ```
 
@@ -35,9 +36,10 @@ qshell qdownload [<ThreadCount>] <LocalDownloadConfig>
 |secret_key|七牛账号对应的SecretKey|N|
 |is_private|是否是私有空间，取值为`true`或`false`|N|
 |prefix|文件的前缀，默认为空|Y|
+|suffix|文件的后缀，默认为空|Y|
 
 #示例
-需要同步空间`qdisk`中的所有文件到本地路径`/Users/jemy/Temp7/backup`下面：
+需要同步空间`qdisk`中的所有以`movies/`开头，并以`.mp4`结尾的文件到本地路径`/Users/jemy/Temp7/backup`下面：
 
 配置文件：
 ```
@@ -48,7 +50,8 @@ qshell qdownload [<ThreadCount>] <LocalDownloadConfig>
 	"access_key"	:	"ELUs327kxVPJrGCXqWae9yioc0xYZyrIpbM6Wh6x",
 	"secret_key"	:	"LVzZY2SqOQ_I_kM1n00ygACVBArDvOWtiLkDtKip",
 	"is_private"	:	false,
-	"prefix"	:	""
+	"prefix"	:	"movies/",
+        "suffix"        :       ".mp4"
 }
 ```
 运行命令：
