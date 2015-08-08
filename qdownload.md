@@ -23,7 +23,7 @@ qshell qdownload [<ThreadCount>] <LocalDownloadConfig>
 	"secret_key"	:	"<Your SecretKey>",
 	"is_private"	:	false,
 	"prefix"	:	"",
-        "suffix"        :       ""
+	"suffix"	:	""
 }
 ```
 
@@ -51,7 +51,7 @@ qshell qdownload [<ThreadCount>] <LocalDownloadConfig>
 	"secret_key"	:	"LVzZY2SqOQ_I_kM1n00ygACVBArDvOWtiLkDtKip",
 	"is_private"	:	false,
 	"prefix"	:	"movies/",
-        "suffix"        :       ".mp4"
+	"suffix"	:	".mp4"
 }
 ```
 运行命令：
