@@ -48,6 +48,17 @@ qshell qupload [<ThreadCount>] <LocalUploadConfig>
 |overwrite|是否覆盖空间中已有的同名文件，默认不覆盖。|Y|
 |check_exists|每个文件上传之前是否检查空间中是否存在同名文件，默认为false，不检查|Y|
 
+**关于`up_host`的可选值：**
+
+在选择`up_host`的时候，可以参考如下选项，另外在上传之前，可以用`ping`来测试一下所选择的域名来判断当前的网络情况。
+
+|场景|值|
+|------|-------|
+|从自己的电脑上传| http://upload.qiniu.com |
+|从服务器上传| http://up.qiniu.com |
+|从海外上传| http://up.qiniug.com |
+|默认，不设置| http://upload.qiniu.com |
+
 备注：
 
 1.所谓的`ignore_dir`的意思，举个例子，我们要同步目录`/Users/jemy/Temp`目录下的文件，该目录下的文件结构如下：
