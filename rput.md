@@ -42,12 +42,11 @@ Put file /Users/jemy/Documents/qiniu.mp4 => if-pbl : 2015/01/18/qiniu.mp4 ( lhsa
 3.上传本地文件`/Users/jemy/Documents/qiniu.mp4`到空间`if-pbl`里面，可以指定上传入口`http://up.qiniu.com`。
 
 ```
-qshell rput if-pbl 2015/01/18/qiniu.mp4 /Users/jemy/Documents/qiniu.mp4 http://up.qiniu.com
+$ qshell rput if-pbl 2015/01/18/qiniu.mp4 /Users/jemy/Documents/qiniu.mp4 http://up.qiniu.com
 ```
 
 输出:
 ```
-$ qshell rput if-pbl 2015/01/18/qiniu.mp4 /Users/jemy/Documents/qiniu.mp4 http://up.qiniu.com
 [Block 5=>93.75%], [Block 6=>93.75%], [Block 7=>70.31%], [Block 6=>25.00%]
 Put file /Users/jemy/Documents/qiniu.mp4 => if-pbl : 2015/01/18/qiniu.mp4 ( lhsawSRA9-0L8b0s-cXmojaMhGqn ) success!
 Last time: 6.08 s, Average Speed: 4201.6 KB/s
