@@ -20,7 +20,7 @@ qshell rput <Bucket> <Key> <LocalFile> [MimeType] [UpHost]
 1.上传本地文件`/Users/jemy/Documents/qiniu.mp4`到空间`if-pbl`里面。
 
 ```
-qshell rput if-pbl qiniu.mp4 /Users/jemy/Documents/qiniu.mp4
+$ qshell rput if-pbl qiniu.mp4 /Users/jemy/Documents/qiniu.mp4
 ```
 输出：
 ```
@@ -31,10 +31,24 @@ Put file /Users/jemy/Documents/qiniu.mp4 => if-pbl : qiniu.mp4 ( lhsawSRA9-0L8b0
 2.上传本地文件`/Users/jemy/Documents/qiniu.mp4`到空间`if-pbl`里面，带前缀`2015/01/18/`，并且指定`MimeType`参数为`video/mp4`
 
 ```
-qshell rput if-pbl 2015/01/18/qiniu.mp4 /Users/jemy/Documents/qiniu.mp4 video/mp4
+$ qshell rput if-pbl 2015/01/18/qiniu.mp4 /Users/jemy/Documents/qiniu.mp4 video/mp4
 ```
 输出：
 ```
 [Block 6=>93.75%], [Block 6=>75.00%], [Block 6=>68.75%], [Block 7=>70.31%]
 Put file /Users/jemy/Documents/qiniu.mp4 => if-pbl : 2015/01/18/qiniu.mp4 ( lhsawSRA9-0L8b0s-cXmojaMhGqn ) success!
+```
+
+3.上传本地文件`/Users/jemy/Documents/qiniu.mp4`到空间`if-pbl`里面，可以指定上传入口`http://up.qiniu.com`。
+
+```
+qshell rput if-pbl 2015/01/18/qiniu.mp4 /Users/jemy/Documents/qiniu.mp4 http://up.qiniu.com
+```
+
+输出:
+```
+$ qshell rput if-pbl 2015/01/18/qiniu.mp4 /Users/jemy/Documents/qiniu.mp4 http://up.qiniu.com
+[Block 5=>93.75%], [Block 6=>93.75%], [Block 7=>70.31%], [Block 6=>25.00%]
+Put file /Users/jemy/Documents/qiniu.mp4 => if-pbl : 2015/01/18/qiniu.mp4 ( lhsawSRA9-0L8b0s-cXmojaMhGqn ) success!
+Last time: 6.08 s, Average Speed: 4201.6 KB/s
 ```
