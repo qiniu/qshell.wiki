@@ -50,7 +50,7 @@ $ qshell fput if-pbl 2015/01/18/qiniu.jpg /Users/jemy/Documents/qiniu.jpg image/
 Put file /Users/jemy/Documents/qiniu.jpg => if-pbl : 2015/01/18/qiniu.jpg ( FgkB8NQwCUZMhhjy5kt_jPXvVTZV ) success!
 ```
 
-3. 上传本地文件`/Users/jemy/Documents/qiniu.jpg`到空间`if-pbl`里面，并且指定指定的上传入口
+3.上传本地文件`/Users/jemy/Documents/qiniu.jpg`到空间`if-pbl`里面，并且指定指定的上传入口
 
 ```
 $ qshell fput if-pbl 2015/01/18/qiniu.mp4 /Users/jemy/Documents/qiniu.mp4 http://up.qiniu.com
