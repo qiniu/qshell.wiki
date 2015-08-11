@@ -33,7 +33,7 @@ qshell fput <Bucket> <Key> <LocalFile> [MimeType] [UpHost]
 1.上传本地文件`/Users/jemy/Documents/qiniu.jpg`到空间`if-pbl`里面。
 
 ```
-qshell fput if-pbl qiniu.jpg /Users/jemy/Documents/qiniu.jpg
+$ qshell fput if-pbl qiniu.jpg /Users/jemy/Documents/qiniu.jpg
 ```
 输出：
 ```
@@ -43,9 +43,21 @@ Put file /Users/jemy/Documents/qiniu.jpg => if-pbl : qiniu.jpg ( FgkB8NQwCUZMhhj
 2.上传本地文件`/Users/jemy/Documents/qiniu.jpg`到空间`if-pbl`里面，带前缀`2015/01/18/`，并且指定`MimeType`参数为`image/jpg`
 
 ```
-qshell fput if-pbl 2015/01/18/qiniu.jpg /Users/jemy/Documents/qiniu.jpg image/jpg
+$ qshell fput if-pbl 2015/01/18/qiniu.jpg /Users/jemy/Documents/qiniu.jpg image/jpg
 ```
 输出：
 ```
 Put file /Users/jemy/Documents/qiniu.jpg => if-pbl : 2015/01/18/qiniu.jpg ( FgkB8NQwCUZMhhjy5kt_jPXvVTZV ) success!
+```
+
+3. 上传本地文件`/Users/jemy/Documents/qiniu.jpg`到空间`if-pbl`里面，并且指定指定的上传入口
+
+```
+$ qshell fput if-pbl 2015/01/18/qiniu.mp4 /Users/jemy/Documents/qiniu.mp4 http://up.qiniu.com
+```
+
+输出：
+```
+Put file /Users/jemy/Documents/qiniu.mp4 => if-pbl : 2015/01/18/qiniu.mp4 ( lhsawSRA9-0L8b0s-cXmojaMhGqn ) success!
+Last time: 8.38 s, Average Speed: 3048.7 KB/s
 ```
