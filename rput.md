@@ -13,7 +13,18 @@ qshell rput <Bucket> <Key> <LocalFile> [MimeType] [UpHost]
 |Key|文件保存在七牛空间的名称|N|
 |LocalFile|本地文件的路径|N|
 |MimeType|指定文件的MimeType|Y|
-|UpHost|上传入口地址，默认http://upload.qiniu.com|Y|
+|UpHost|上传入口地址，默认 http://upload.qiniu.com|Y|
+
+**关于`up_host`的可选值：**
+
+在选择`up_host`的时候，可以参考如下选项，另外在上传之前，可以用`ping`来测试一下所选择的域名来判断当前的网络情况。
+
+|场景|值|
+|------|-------|
+|从自己的电脑上传| http://upload.qiniu.com |
+|从服务器上传| http://up.qiniu.com |
+|从海外上传| http://up.qiniug.com |
+|默认，不设置| http://upload.qiniu.com |
 
 #示例
 
