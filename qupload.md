@@ -90,7 +90,7 @@ qshell qupload [<ThreadCount>] <LocalUploadConfig>
 
 **关于`ignore_dir`和`key_prefix`**
 
-1.所谓的`ignore_dir`的意思，举个例子，我们要同步目录`/Users/jemy/Temp`目录下的文件，该目录下的文件结构如下：
+所谓的`ignore_dir`的意思，举个例子，我们要同步目录`/Users/jemy/Temp`目录下的文件，该目录下的文件结构如下：
 ```
 .
 ├── f1
@@ -99,7 +99,7 @@ qshell qupload [<ThreadCount>] <LocalUploadConfig>
 ```
 如果我们忽略文件路径(ignore_dir=true)，那么保存在七牛空间中的文件名将是`world.txt`和`hello.txt`。如果不忽略文件路径(ignore_dir=false)，那么保存在七牛空间中的文件名将是`f1/world.txt`和`hello.txt`。
 
-2.如果指定`key_prefix`这个参数，那么程序将在本地的文件名前面加上这个字符串。这个`key_prefix`在`ignore_dir`的基础上生效，比如我们忽略文件路径(ignore_dir=true)的情况下，`key_prefix`指定为`2015/01/18/`，那么最终保存在七牛的文件名将是`2015/01/18/hello.txt`和`2015/01/18/world.txt`，如果我们不忽略文件路径(ignore_dir=false)的情况下，`key_prefix`指定为`2015/01/18/`，那么最终保存在七牛的文件名将是`2015/01/18/f1/world.txt`和`2015/01/18/hello.txt`。
+如果指定`key_prefix`这个参数，那么程序将在本地的文件名前面加上这个字符串。这个`key_prefix`在`ignore_dir`的基础上生效，比如我们忽略文件路径(ignore_dir=true)的情况下，`key_prefix`指定为`2015/01/18/`，那么最终保存在七牛的文件名将是`2015/01/18/hello.txt`和`2015/01/18/world.txt`，如果我们不忽略文件路径(ignore_dir=false)的情况下，`key_prefix`指定为`2015/01/18/`，那么最终保存在七牛的文件名将是`2015/01/18/f1/world.txt`和`2015/01/18/hello.txt`。
 
 #示例
 
