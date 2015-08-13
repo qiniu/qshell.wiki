@@ -68,7 +68,7 @@ qshell qupload [<ThreadCount>] <LocalUploadConfig>
  `skip_prefixes` 根据文件的前缀或者目录的前缀来跳过，不上传文件或匹配目录下的文件
  `skip_suffixes` 根据文件的后缀或者目录的后缀来跳过，不上传文件或者匹配目录下的文件
  
- `skip_prefixes` 和 `skip_suffixes` 里面都可以指定多个要忽略的文件或目录前缀或者后缀。
+ `skip_prefixes` 和 `skip_suffixes` 里面都可以指定多个要忽略的文件或目录前缀或者后缀，彼此用空格分开，另外字符串两边的空白字符会被忽略。
  
  比如对于目录  `/Users/jemy/Temp/upload` 下的文件，`src_dir`设置为 `/Users/jemy/Temp/upload`
  
