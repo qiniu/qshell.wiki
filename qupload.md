@@ -88,7 +88,7 @@ qshell qupload [<ThreadCount>] <LocalUploadConfig>
  
 注意：`skip_prefixes` 和 `skip_suffixes` 均不支持通配符。
 
-备注：
+**关于`ignore_dir`和`key_prefix`**
 
 1.所谓的`ignore_dir`的意思，举个例子，我们要同步目录`/Users/jemy/Temp`目录下的文件，该目录下的文件结构如下：
 ```
