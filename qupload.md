@@ -118,7 +118,7 @@ qshell qupload [<ThreadCount>] <LocalUploadConfig>
 
 使用命令：
 ```
-qshell qupload qupload_tmp7.conf
+qshell qupload 10 qupload_tmp7.conf
 ```
 
 输出如下：
