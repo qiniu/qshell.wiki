@@ -56,7 +56,7 @@ qshell qdownload [<ThreadCount>] <LocalDownloadConfig>
 ```
 运行命令：
 ```
-qshell qdownload qdisk_down.conf
+qshell qdownload 10 qdisk_down.conf
 ```
 
 **PS**:在Windows系统下面使用的时候，注意`dest_dir`的设置遵循`D:\\jemy\\backup`这种方式。也就是路径里面的`\`要有两个（`\\`）。
