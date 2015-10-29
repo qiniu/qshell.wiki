@@ -44,7 +44,7 @@ qshell qupload [<ThreadCount>] <LocalUploadConfig>
 |access_key|七牛账号对应的AccessKey|N|
 |secret_key|七牛账号对应的SecretKey|N|
 |bucket|同步数据的目标空间名称，可以为公开空间或私有空间|N|
-|up_host|上传域名，可选设置，默认为 http://upload.qiniu.com|Y|
+|up_host|上传域名，可选设置，默认为 http://up.qiniu.com|Y|
 |ignore_dir|保存文件在七牛空间时，使用的文件名是否忽略本地路径，默认为false|Y|
 |key_prefix|在保存文件在七牛空间时，使用的文件名的前缀，默认为空字符串|Y|
 |overwrite|是否覆盖空间中已有的同名文件，默认不覆盖。|Y|
@@ -61,7 +61,7 @@ qshell qupload [<ThreadCount>] <LocalUploadConfig>
 |从自己的电脑上传| http://upload.qiniu.com |
 |从服务器上传| http://up.qiniu.com |
 |从海外上传| http://up.qiniug.com |
-|默认，不设置| http://upload.qiniu.com |
+|默认，不设置| http://up.qiniu.com |
 
 **关于`skip_prefixes`和`skip_suffixes`**
 
