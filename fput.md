@@ -15,7 +15,7 @@ qshell fput <Bucket> <Key> <LocalFile> [Overwrite] [MimeType] [UpHost]
 |Bucket|七牛空间名称，可以为公开空间或私有空间|N|
 |Key|文件保存在七牛空间的名称|N|
 |LocalFile|本地文件的路径|N|
-|Overwrite|是否覆盖空间已有文件，默认为false|Y|
+|Overwrite|是否覆盖空间已有文件，默认为`false`|Y|
 |MimeType|指定文件的MimeType|Y|
 |UpHost|上传入口地址，默认 http://up.qiniu.com|Y|
 
