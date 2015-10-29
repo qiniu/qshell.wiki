@@ -5,7 +5,7 @@
 #格式
 
 ```
-qshell fput <Bucket> <Key> <LocalFile> [MimeType] [UpHost]
+qshell fput <Bucket> <Key> <LocalFile> [Overwrite] [MimeType] [UpHost]
 ```
 
 #参数
@@ -15,8 +15,9 @@ qshell fput <Bucket> <Key> <LocalFile> [MimeType] [UpHost]
 |Bucket|七牛空间名称，可以为公开空间或私有空间|N|
 |Key|文件保存在七牛空间的名称|N|
 |LocalFile|本地文件的路径|N|
+|Overwrite|是否覆盖空间已有文件，默认为false|Y|
 |MimeType|指定文件的MimeType|Y|
-|UpHost|上传入口地址，默认 http://upload.qiniu.com|Y|
+|UpHost|上传入口地址，默认 http://up.qiniu.com|Y|
 
 **关于`up_host`的可选值：**
 
@@ -27,7 +28,7 @@ qshell fput <Bucket> <Key> <LocalFile> [MimeType] [UpHost]
 |从自己的电脑上传| http://upload.qiniu.com |
 |从服务器上传| http://up.qiniu.com |
 |从海外上传| http://up.qiniug.com |
-|默认，不设置| http://upload.qiniu.com |
+|默认，不设置| http://up.qiniu.com |
 
 #示例
 1.上传本地文件`/Users/jemy/Documents/qiniu.jpg`到空间`if-pbl`里面。
