@@ -37,7 +37,7 @@ qshell account ELUs327kxVPJrGCXqWae9yioc0xYZyrIpbM6Wh6x LVzZY2SqOQ_I_kM1n00ygACV
 qshell account ELUs327kxVPJrGCXqWae9yioc0xYZyrIpbM6Wh6x LVzZY2SqOQ_I_kM1n00ygACVBArDvOWtiLkDtKiw nb
 ```
 
-3.输出当前用户设置的AccessKey和SecretKey
+3.输出当前用户设置的AccessKey和SecretKey和机房区域
 ```
 qshell account
 ```
