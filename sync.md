@@ -18,7 +18,7 @@ qshell [-d] sync <SrcResUrl> <Bucket> <Key> [<UpHostIp>]
 
 #示例
 
-1.抓取一个资源并以指定的文件名保存在七牛的空间里面：
+抓取一个资源并以指定的文件名保存在七牛的空间里面：
 ```
 $ qshell -d sync http://if-pbl.qiniudn.com/test_big_movie.mp4 if-pbl test.mp4
 
