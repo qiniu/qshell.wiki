@@ -31,6 +31,7 @@ $ dig up.qiniu.com
 $ dig up-z1.qiniu.com
 ```
 
+**备注：**请使用该命令同步数据的时候，先使用`qshell zone`来确认目标机房是否设置正确。
 
 #示例
 
