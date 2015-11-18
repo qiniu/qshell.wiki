@@ -24,17 +24,18 @@ qshell qupload [<ThreadCount>] <LocalUploadConfig>
 
 ```
 {
-    "src_dir"	:	"<LocalPath>",
-    "access_key":	"<Your AccessKey>",
-    "secret_key":	"<Your SecretKey>",
-    "bucket"	:	"<Bucket>",
-    "up_host"   :   "<Upload Host>",
-    "ignore_dir":	false,
-    "key_prefix":	"<Key Prefix>",
-    "overwrite" :	false,
-    "check_exists" :    false,
-    "skip_prefixes"	:	".git,bin",
-    "skip_suffixes"	:	".DS_Store,.exe"
+   "src_dir"            :   "<LocalPath>",
+   "access_key"         :   "<Your AccessKey>",
+   "secret_key"         :   "<Your SecretKey>",
+   "bucket"             :   "<Bucket>",
+   "ignore_dir"         :   false,
+   "key_prefix"         :   "<Key Prefix>",
+   "up_host"            :   "<Upload Host>",
+   "overwrite"          :   false,
+   "check_exists"       :   false,
+   "skip_file_prefixes" :   ".git,bin",
+   "skip_path_prefixes" :   "hello/,temp/",
+   "skip_suffixes"      :   ".DS_Store,.exe"
 }
 ```
 
@@ -49,10 +50,11 @@ qshell qupload [<ThreadCount>] <LocalUploadConfig>
 |key_prefix|在保存文件在七牛空间时，使用的文件名的前缀，默认为空字符串|Y|
 |overwrite|是否覆盖空间中已有的同名文件，默认不覆盖。|Y|
 |check_exists|每个文件上传之前是否检查空间中是否存在同名文件，默认为false，不检查|Y|
-|skip_prefixes|跳过所有以该前缀列表里面字符串为前缀的文件或者目录|Y|
+|skip_file_prefixes|跳过所有文件名（不带相对路径）以该前缀列表里面字符串为前缀的文件|Y|
+|skip_path_prefixes|跳过所有文件路径（相对路径）以该前缀列表里面字符串为前缀的文件|Y|
 |skip_suffixes|跳过所有以该后缀列表里面字符串为后缀的文件或者目录|Y|
 
-**关于`up_host`的可选值：**
+**关于`up_host`的可选值(一般不需要自己设置)：**
 
 在选择`up_host`的时候，可以参考如下选项，另外在上传之前，可以用`ping`来测试一下所选择的域名来判断当前的网络情况。
 
@@ -63,12 +65,13 @@ qshell qupload [<ThreadCount>] <LocalUploadConfig>
 |从海外上传| http://up.qiniug.com |
 |默认，不设置| http://up.qiniu.com |
 
-**关于`skip_prefixes`和`skip_suffixes`**
+**关于`skip_file_prefixes`，`skip_path_prefixes`和`skip_suffixes`**
 
- `skip_prefixes` 根据文件的前缀或者目录的前缀来跳过，不上传文件或匹配目录下的文件
+ `skip_file_prefixes` 根据文件名（不带相对路径）的前缀来跳过，不上传匹配的文件
+ `skip_path_prefixes` 根据文件路径（相对路径）的前缀来跳过，不上传匹配的文件
  `skip_suffixes` 根据文件的后缀或者目录的后缀来跳过，不上传文件或者匹配目录下的文件
  
- `skip_prefixes` 和 `skip_suffixes` 里面都可以指定多个要忽略的文件或目录前缀或者后缀，彼此用空格分开，另外字符串两边的空白字符会被忽略。
+ `skip_file_prefixes`，`skip_path_prefixes` 和 `skip_suffixes` 里面都可以指定多个要忽略的文件或目录前缀或者后缀，彼此用空格分开，另外字符串两边的空白字符会被忽略。
  
  比如对于目录  `/Users/jemy/Temp/upload` 下的文件，`src_dir`设置为 `/Users/jemy/Temp/upload`
  
@@ -84,9 +87,9 @@ qshell qupload [<ThreadCount>] <LocalUploadConfig>
      └── cloud-market-3.jpg
 ```
  
-我们可以设置`skip_suffixes` 为 `.txt` 来忽略txt文件，或者`skip_prefixes`为`test`来跳过`test`文件夹不上传。
+我们可以设置`skip_suffixes` 为 `.txt` 来忽略txt文件，或者`skip_path_prefixes`为`test`来跳过`test`文件夹不上传。
  
-注意：`skip_prefixes` 和 `skip_suffixes` 均不支持通配符。
+注意：`skip_file_prefixes`，`skip_path_prefixes` 和 `skip_suffixes` 均不支持通配符。
 
 **关于`ignore_dir`和`key_prefix`**
 
