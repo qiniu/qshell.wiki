@@ -60,7 +60,7 @@ qshell qupload [<ThreadCount>] <LocalUploadConfig>
 
 |场景|值|
 |------|-------|
-|从自己的电脑上传| http://upload.qiniu.com |
+|网络环境不佳上传| http://upload.qiniu.com |
 |从服务器上传| http://up.qiniu.com |
 |从海外上传| http://up.qiniug.com |
 |默认，不设置| http://up.qiniu.com |
