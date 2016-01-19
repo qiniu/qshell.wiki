@@ -35,7 +35,8 @@ qshell qupload [<ThreadCount>] <LocalUploadConfig>
    "check_exists"       :   false,
    "skip_file_prefixes" :   ".git,bin",
    "skip_path_prefixes" :   "hello/,temp/",
-   "skip_suffixes"      :   ".DS_Store,.exe"
+   "skip_suffixes"      :   ".DS_Store,.exe",
+   "rescan_local"       :   true
 }
 ```
 
@@ -53,6 +54,7 @@ qshell qupload [<ThreadCount>] <LocalUploadConfig>
 |skip_file_prefixes|跳过所有文件名（不带相对路径）以该前缀列表里面字符串为前缀的文件|Y|
 |skip_path_prefixes|跳过所有文件路径（相对路径）以该前缀列表里面字符串为前缀的文件|Y|
 |skip_suffixes|跳过所有以该后缀列表里面字符串为后缀的文件或者目录|Y|
+|rescan_local|默认情况下，本地新增的文件不会被同步，需要手动设置为true才会去检测新增文件。|Y|
 
 **关于`up_host`的可选值(一般不需要自己设置)：**
 
