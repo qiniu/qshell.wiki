@@ -28,6 +28,7 @@ qshell qupload [<ThreadCount>] <LocalUploadConfig>
    "access_key"         :   "<Your AccessKey>",
    "secret_key"         :   "<Your SecretKey>",
    "bucket"             :   "<Bucket>",
+   "zone"               :   "<Zone>"
    "ignore_dir"         :   false,
    "key_prefix"         :   "<Key Prefix>",
    "up_host"            :   "<Upload Host>",
@@ -46,6 +47,7 @@ qshell qupload [<ThreadCount>] <LocalUploadConfig>
 |access_key|七牛账号对应的AccessKey|N|
 |secret_key|七牛账号对应的SecretKey|N|
 |bucket|同步数据的目标空间名称，可以为公开空间或私有空间|N|
+|zone|空间所属的区域位置，可选值为`nb`，`bc`和`aws`，默认为`nb`|Y|
 |up_host|上传域名，可选设置，默认为 http://up.qiniu.com|Y|
 |ignore_dir|保存文件在七牛空间时，使用的文件名是否忽略本地路径，默认为false|Y|
 |key_prefix|在保存文件在七牛空间时，使用的文件名的前缀，默认为空字符串|Y|
