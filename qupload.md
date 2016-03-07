@@ -136,7 +136,7 @@ qshell qupload [<ThreadCount>] <LocalUploadConfig>
 }
 ```
 
->上面的配置文件将同步本地目录`/Users/jemy/Temp7`下面的文件到空间`if-pbl`中，所有的保存在空间中的文件将以`相对于`路径`/Users/jemy/Temp7`的文件路径来命名。所以，保存在空间中的文件名是：
+上面的配置文件将同步本地目录`/Users/jemy/Temp7`下面的文件到空间`if-pbl`中，所有的保存在空间中的文件将以`相对于`路径`/Users/jemy/Temp7`的文件路径来命名。所以，保存在空间中的文件名是：
 
 ```
 frog.png
@@ -167,3 +167,25 @@ sub1/sub2/funny.png
 2016/03/07/sub1/golang.png
 2016/03/07/sub1/sub2/funny.png
 ```
+
+### 想要忽略本地文件的相对路径，比如本地存在一些层级，但是层级里面的文件和外面的文件名称和内容都相同的情况下，为了避免重复上传不需要的文件，可以使用忽略本地文件的相对路径的方法。这种情况下，也可以附带额外的前缀。
+
+```
+{
+	"src_dir" 		:	"/Users/jemy/Temp7",
+	"access_key" 	:	"ELUs327kxVPJrGCXqWaexyioc0xYZyrIpbM6Wh6x",
+	"secret_key"	:	"LVzZY2SqOQ_I_kM1n02ygACVBArDvOWtiLkDtKip",
+	"bucket"		:	"if-pbl",
+	"key_prefix"	:	"2016/03/08/",
+	"ignore_dir"	:	true
+}
+```
+
+那么，保存在空间中的文件名是：
+
+```
+2016/03/08/frog.png
+2016/03/08/funny.png
+2016/03/08/golang.png
+```
+由于`sub1`和`sub2`里面的文件和上一个层级相同，默认会被忽略（通过默认不支持同名文件覆盖上传实现）
