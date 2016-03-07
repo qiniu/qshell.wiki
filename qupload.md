@@ -62,15 +62,15 @@ qshell qupload [<ThreadCount>] <LocalUploadConfig>
 
 **备注：可选参数可以根据个人需要设置，不使用时不必写在配置文件中**
 
-**关于`up_host`的可选值(一般不需要自己设置)：**
+**关于`up_host`的可选值(一般不需要自己设置，默认的效果即是最好的！！！)：**
 
 在选择`up_host`的时候，可以参考如下选项，另外在上传之前，可以用`ping`来测试一下所选择的域名来判断当前的网络情况。
 
 |场景|值|
 |------|-------|
-|网络环境不佳上传| http://upload.qiniu.com |
-|从服务器上传| http://up.qiniu.com |
-|从海外上传| http://up.qiniug.com |
+|国内CDN加速上传（网络不佳的情况下）| http://upload.qiniu.com |
+|国内常规上传| http://up.qiniu.com |
+|海外上传到国内| http://up.qiniug.com |
 |默认，不设置| http://up.qiniu.com |
 
 **关于`skip_file_prefixes`，`skip_path_prefixes`和`skip_suffixes`**
