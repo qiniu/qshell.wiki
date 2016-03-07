@@ -112,53 +112,35 @@ qshell qupload [<ThreadCount>] <LocalUploadConfig>
 
 如果指定`key_prefix`这个参数，那么程序将在本地的文件名前面加上这个字符串。这个`key_prefix`在`ignore_dir`的基础上生效，比如我们忽略文件路径(ignore_dir=true)的情况下，`key_prefix`指定为`2015/01/18/`，那么最终保存在七牛的文件名将是`2015/01/18/hello.txt`和`2015/01/18/world.txt`，如果我们不忽略文件路径(ignore_dir=false)的情况下，`key_prefix`指定为`2015/01/18/`，那么最终保存在七牛的文件名将是`2015/01/18/f1/world.txt`和`2015/01/18/hello.txt`。
 
-#示例
-
-我们就把刚刚所示的`/Users/jemy/Temp7`目录下面的文件同步到七牛。配置文件如下：
+# 场景化文件同步本地目录`/Users/jemy/Temp7`，下面是这个路径的文件树状结构：
 
 ```
-{
-	"src_dir" 	:	"/Users/jemy/Temp7",
-	"access_key" 	:	"ELUs327kxVPJrGCXqWae9yioc0xYZyrIpbM6Wh6x",
-	"secret_key"	:	"LVzZY2SqOQ_I_kM1n00ygACVBArDvOWtiLkDtKip",
-	"bucket"	:	"if-pbl",
-	"ignore_dir"	:	true,
-	"key_prefix"	:	"2015/01/18/x/"
-}
+├── frog.png
+├── funny.png
+├── golang.png
+└── sub1
+    ├── golang.png
+    └── sub2
+        └── funny.png
 ```
 
-使用命令：
-```
-qshell qupload 10 qupload_tmp7.conf
-```
-
-输出如下：
-```
-Uploading /Users/jemy/Temp7/hello.txt => 2015/01/18/x/hello.txt (2/2, 100%) ...
-Upload done!
-```
-
-最终空间里面的文件列表如下：
-```
-2015/01/18/x/hello.txt	text/plain	2015-01-18 23:42:20	0 B
-2015/01/18/x/world.txt  text/plain	2015-01-18 23:42:20	0 B
-```
-
----
-
-如果是在windows下面同步文件，那么配置文件可以这样写：
+### 想要同步本地文件到七牛，最简单的方式
 
 ```
 {
-    "src_dir"		:	"C:\\Users\\jemy\\Documents\\qfrog",
-    "access_key"	:	"ELUs327kxVPJrGCXqWae9yioc0xYZyrIpbM6Wh6x",
-    "secret_key"	:	"LVzZY2SqOQ_I_kM1n00ygACVBArDvOWtiLkDtKip",
-    "up_host"		:	"http://up.qiniu.com",
-    "bucket"		:	"if-pbl",
-    "ignore_dir"	:	false,
-    "overwrite"		:	false,
-    "check_exists"	:	false
+	"src_dir" 		:	"/Users/jemy/Temp7",
+	"access_key" 	:	"ELUs327kxVPJrGCXqWaexyioc0xYZyrIpbM6Wh6x",
+	"secret_key"	:	"LVzZY2SqOQ_I_kM1n02ygACVBArDvOWtiLkDtKip",
+	"bucket"		:	"if-pbl"
 }
 ```
 
-注意上面的`src_dir`的写法。
+>上面的配置文件将同步本地目录`/Users/jemy/Temp7`下面的文件到空间`if-pbl`中，所有的保存在空间中的文件将以`相对于`路径`/Users/jemy/Temp7`的文件路径来命名。所以，保存在空间中的文件名是：
+
+```
+frog.png
+funny.png
+golang.png
+sub1/golang.png
+sub1/sub2/funny.png
+```
