@@ -145,3 +145,25 @@ golang.png
 sub1/golang.png
 sub1/sub2/funny.png
 ```
+
+### 想要给同步到七牛的空间加上统一前缀
+
+```
+{
+	"src_dir" 		:	"/Users/jemy/Temp7",
+	"access_key" 	:	"ELUs327kxVPJrGCXqWaexyioc0xYZyrIpbM6Wh6x",
+	"secret_key"	:	"LVzZY2SqOQ_I_kM1n02ygACVBArDvOWtiLkDtKip",
+	"bucket"		:	"if-pbl",
+	"key_prefix"	:	"2016/03/07/"
+}
+```
+
+那么，保存在空间中的文件名是：
+
+```
+2016/03/07/frog.png
+2016/03/07/funny.png
+2016/03/07/golang.png
+2016/03/07/sub1/golang.png
+2016/03/07/sub1/sub2/funny.png
+```
