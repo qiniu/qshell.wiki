@@ -16,7 +16,7 @@ qshell sync <SrcResUrl> <Bucket> <Key> [<UpHostIp>]
 |SrcResUrl|互联网上资源的链接，必须是可访问的链接|N|
 |Bucket|空间名称，可以为公开空间或者私有空间|N|
 |Key|该资源保存在空间中的名字|N|
-|UpHostIp|上传入口的IP地址，一般在大文件的情况下，可以指定上传入口的IP来减少DNS环境，提升同步速度|Y|
+|UpHostIp|上传入口的IP地址，一般在大文件的情况下，可以指定上传入口的IP来减少DNS环节，提升同步速度|Y|
 
 
 **备注：**
