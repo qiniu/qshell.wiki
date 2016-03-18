@@ -29,7 +29,7 @@ qshell qupload [<ThreadCount>] <LocalUploadConfig>
    "secret_key"         :   "<Your SecretKey>",
    "bucket"             :   "<Bucket>",
    "file_list"          :   "<FileList>",
-   "zone"               :   "<Zone>"
+   "zone"               :   "<Zone>",
    "ignore_dir"         :   false,
    "key_prefix"         :   "<Key Prefix>",
    "up_host"            :   "<Upload Host>",
