@@ -23,7 +23,8 @@ qshell qdownload [<ThreadCount>] <LocalDownloadConfig>
 	"secret_key"	:	"<Your SecretKey>",
 	"is_private"	:	false,
 	"prefix"	:	"",
-	"suffix"	:	""
+	"suffix"	:	"",
+	"referer"	:	""
 }
 ```
 
@@ -53,7 +54,7 @@ qshell qdownload [<ThreadCount>] <LocalDownloadConfig>
 	"is_private"	:	false,
 	"prefix"	:	"movies/",
 	"suffix"	:	".mp4",
-        "referer"       :       "http://www.baidu.com"
+	"referer"       :       "http://www.baidu.com"
 }
 ```
 运行命令：
