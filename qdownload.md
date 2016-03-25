@@ -37,6 +37,7 @@ qshell qdownload [<ThreadCount>] <LocalDownloadConfig>
 |is_private|是否是私有空间，取值为`true`或`false`|N|
 |prefix|文件的前缀，默认为空|Y|
 |suffix|文件的后缀，默认为空|Y|
+|referer|如果开启防盗链的话，可能需要添加允许访问的Referer头部|Y|
 
 #示例
 需要同步空间`qdisk`中的所有以`movies/`开头，并以`.mp4`结尾的文件到本地路径`/Users/jemy/Temp7/backup`下面：
@@ -51,7 +52,8 @@ qshell qdownload [<ThreadCount>] <LocalDownloadConfig>
 	"secret_key"	:	"LVzZY2SqOQ_I_kM1n00ygACVBArDvOWtiLkDtKip",
 	"is_private"	:	false,
 	"prefix"	:	"movies/",
-	"suffix"	:	".mp4"
+	"suffix"	:	".mp4",
+        "referer"       :       "http://www.baidu.com"
 }
 ```
 运行命令：
