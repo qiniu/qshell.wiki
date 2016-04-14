@@ -35,6 +35,8 @@ qshell qupload [<ThreadCount>] <LocalUploadConfig>
    "up_host"            :   "<Upload Host>",
    "overwrite"          :   false,
    "check_exists"       :   false,
+   "check_hash"         :   false,
+   "check_size"         :   false,
    "skip_file_prefixes" :   ".git,bin",
    "skip_path_prefixes" :   "hello/,temp/",
    "skip_fixed_strings" :   ".svn",
@@ -58,6 +60,8 @@ qshell qupload [<ThreadCount>] <LocalUploadConfig>
 |key_prefix|在保存文件在七牛空间时，使用的文件名的前缀，默认为空字符串|Y|
 |overwrite|是否覆盖空间中已有的同名文件，默认不覆盖。|Y|
 |check_exists|每个文件上传之前是否检查空间中是否存在同名文件，默认为false，不检查|Y|
+|check_hash|在`check_exists`设置为`true`的情况下生效，是否检查本地文件hash和空间文件hash一致，默认不检查，节约同步时间|Y|
+|check_size|在`check_exists`设置为`true`的情况下，如果`check_hash`为`false`，那么你可以设置`check_size`为`true`做简单的大小检查，以查看本地文件和空间文件大小是否一致，默认不检查|Y|
 |skip_file_prefixes|跳过所有文件名（不带相对路径）以该前缀列表里面字符串为前缀的文件|Y|
 |skip_path_prefixes|跳过所有文件路径（相对路径）以该前缀列表里面字符串为前缀的文件|Y|
 |skip_fixed_strings|跳过所有文件路径（相对路径）中包含该字符串列表中字符串的文件|Y|
@@ -78,6 +82,16 @@ qshell qupload [<ThreadCount>] <LocalUploadConfig>
 |国内常规上传| http://up.qiniu.com |
 |海外上传到国内| http://up.qiniug.com |
 |默认，不设置| http://up.qiniu.com |
+
+**关于`check_exists`，`overwrite`，`check_hash`，`check_size`的关系**
+
+默认情况下，同步程序不会检查本地文件是否已经在空间中有一个同名文件，这样如果空间中已经存储同名文件，那么上传默认就会失败，在这个时候，如果`overwrite`设置为`true`的话，会覆盖远程文件，否则会报错`{"error":"file exists"}`。
+
+如果设置了`check_exists`为`true`，那么同步程序在上传每个文件之前，会检查空间中是否存在同名文件，如果发现同名文件的话，它会根据`check_hash`和`check_size`的值来做进一步的匹配检查，如果最后确认文件内容或者大小一致，那么就不再重复同步这个文件，否则会根据`overwrite`的状态决定是否去强制覆盖。
+
+其中`check_hash`设置为`true`的时候会在`check_exists`发现文件已在空间存在的情况下，计算本地文件的hash来和空间中的文件hash进行匹配，如果一致则不重复同步，否则在`overwrite`为`true`的情况下会去强制覆盖。
+
+因为计算本地文件的hash在文件较大的情况下可能会比较耗时，如果你确信空间中如果存在同名文件的话，那么它的内容肯定是和本地一致的，那么做简单的文件大小检查可以节约很多时间，这个`check_size`为`true`将在`check_exists`为`true`，同时`check_hash`为`false`的时候生效，仅检查本地文件大小是否和远程的一致，如果不一致，那么在`overwrite`为`true`的情况下会去强制覆盖。
 
 **关于`skip_file_prefixes`，`skip_path_prefixes`，`skip_fixed_strings`和`skip_suffixes`**
 
