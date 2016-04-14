@@ -79,13 +79,14 @@ qshell qupload [<ThreadCount>] <LocalUploadConfig>
 |海外上传到国内| http://up.qiniug.com |
 |默认，不设置| http://up.qiniu.com |
 
-**关于`skip_file_prefixes`，`skip_path_prefixes`和`skip_suffixes`**
+**关于`skip_file_prefixes`，`skip_path_prefixes`，`skip_fixed_strings`和`skip_suffixes`**
 
  `skip_file_prefixes` 根据文件名（不带相对路径）的前缀来跳过，不上传匹配的文件
  `skip_path_prefixes` 根据文件路径（相对路径）的前缀来跳过，不上传匹配的文件
+ `skip_fixed_strings` 根据文件路径（相对路径）中包含的字符串来跳过，不上传路径中含有指定字符串列表中字符串的文件
  `skip_suffixes` 根据文件的后缀或者目录的后缀来跳过，不上传文件或者匹配目录下的文件
  
- `skip_file_prefixes`，`skip_path_prefixes` 和 `skip_suffixes` 里面都可以指定多个要忽略的文件或目录前缀或者后缀，彼此用空格分开，另外字符串两边的空白字符会被忽略。
+ `skip_file_prefixes`，`skip_path_prefixes`，`skip_fixed_strings`和 `skip_suffixes` 里面都可以指定多个要忽略的文件或目录前缀或者后缀或者子字符串，彼此用`逗号`分开，另外字符串两边的空白字符会被忽略。
  
  比如对于目录  `/Users/jemy/Temp/upload` 下的文件，`src_dir`设置为 `/Users/jemy/Temp/upload`
  
@@ -103,7 +104,7 @@ qshell qupload [<ThreadCount>] <LocalUploadConfig>
  
 我们可以设置`skip_suffixes` 为 `.txt` 来忽略txt文件，或者`skip_path_prefixes`为`test`来跳过`test`文件夹不上传。
  
-注意：`skip_file_prefixes`，`skip_path_prefixes` 和 `skip_suffixes` 均不支持通配符。
+注意：`skip_file_prefixes`，`skip_path_prefixes`，`skip_fixed_strings` 和 `skip_suffixes` 均不支持通配符。
 
 **关于`ignore_dir`和`key_prefix`**
 
