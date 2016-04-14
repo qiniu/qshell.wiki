@@ -37,8 +37,11 @@ qshell qupload [<ThreadCount>] <LocalUploadConfig>
    "check_exists"       :   false,
    "skip_file_prefixes" :   ".git,bin",
    "skip_path_prefixes" :   "hello/,temp/",
+   "skip_fixed_strings" :   ".svn",
    "skip_suffixes"      :   ".DS_Store,.exe",
-   "rescan_local"       :   true
+   "rescan_local"       :   true,
+   "log_file"           :   "upload.log",
+   "log_level"          :   "info"
 }
 ```
 
@@ -57,8 +60,11 @@ qshell qupload [<ThreadCount>] <LocalUploadConfig>
 |check_exists|每个文件上传之前是否检查空间中是否存在同名文件，默认为false，不检查|Y|
 |skip_file_prefixes|跳过所有文件名（不带相对路径）以该前缀列表里面字符串为前缀的文件|Y|
 |skip_path_prefixes|跳过所有文件路径（相对路径）以该前缀列表里面字符串为前缀的文件|Y|
+|skip_fixed_strings|跳过所有文件路径（相对路径）中包含该字符串列表中字符串的文件|Y|
 |skip_suffixes|跳过所有以该后缀列表里面字符串为后缀的文件或者目录|Y|
 |rescan_local|默认情况下，本地新增的文件不会被同步，需要手动设置为true才会去检测新增文件。|Y|
+|log_level|上传日志输出级别，可选值为`debug`,`info`,`warn`,`error`,默认`info`|Y|
+|log_file|上传日志的输出文件，可选值为`stdout`,`stderr`,`本地日志文件名`，默认`stdout`|Y|
 
 **备注：可选参数可以根据个人需要设置，不使用时不必写在配置文件中**
 
