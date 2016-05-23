@@ -5,7 +5,7 @@
 #格式
 
 ```
-qshell m3u8delete <Bucket> <M3u8Key> [<IsPrivate>]
+qshell m3u8delete <Bucket> <M3u8Key>
 ``` 
 
 #参数
@@ -14,7 +14,6 @@ qshell m3u8delete <Bucket> <M3u8Key> [<IsPrivate>]
 |--------|--------|-------|
 |Bucket|m3u8文件所在空间，可以为公开空间或私有空间|N|
 |M3u8Key|m3u8文件的名字|N|
-|IsPrivate|指出空间属性，可选值为true或false，默认为false，即公开空间|Y|
 
 #示例
 
@@ -25,6 +24,6 @@ qshell m3u8delete if-pbl qiniu.m3u8
 
 2.删除私有空间中m3u8文件及其所引用的所有切片文件。
 ```
-qshell m3u8delete if-pri qiniu.m3u8 true
+qshell m3u8delete if-pri qiniu.m3u8
 ```
  
