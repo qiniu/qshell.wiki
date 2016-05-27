@@ -25,7 +25,7 @@ qshell qdownload [<ThreadCount>] <LocalDownloadConfig>
 	"prefix"	:	"",
 	"suffix"	:	"",
 	"referer"	:	"",
-        "zone"          :       ""
+	"zone"		:	""
 }
 ```
 
