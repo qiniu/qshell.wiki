@@ -8,7 +8,7 @@ qshell qdownload [<ThreadCount>] <LocalDownloadConfig>
 
 |参数名称|描述|可选参数|取值范围|
 |----------|-----------|----------|---------|
-|ThreadCount|下载的并发协程数量|Y|1-10，如果不在这个范围内，默认为5|
+|ThreadCount|下载的并发协程数量|Y|1-100，如果不在这个范围内，默认为5|
 |LocalDownloadConfig|本地下载的配置文件，内容包括要下载的文件所在空间，文件前缀等信息，具体参考配置文件说明|N||
 
 #配置
