@@ -68,6 +68,7 @@ Last time: 8.38 s, Average Speed: 3048.7 KB/s
 $ qshell fput if-put 2015/01/18/qiniu.mp4 /Users/jemy/Documents/qiniu.mp4 true
 ```
 输出：
+```
 Put file /Users/jemy/Documents/qiniu.mp4 => if-pbl : 2015/01/18/qiniu.mp4 ( lhsawSRA9-0L8b0s-cXmojaMhGqn ) success!
 Last time: 8.38 s, Average Speed: 3048.7 KB/s
 ```
