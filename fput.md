@@ -51,7 +51,7 @@ $ qshell fput if-pbl 2015/01/18/qiniu.jpg /Users/jemy/Documents/qiniu.jpg image/
 Put file /Users/jemy/Documents/qiniu.jpg => if-pbl : 2015/01/18/qiniu.jpg ( FgkB8NQwCUZMhhjy5kt_jPXvVTZV ) success!
 ```
 
-3.上传本地文件`/Users/jemy/Documents/qiniu.jpg`到空间`if-pbl`里面，并且指定指定的上传入口
+3.上传本地文件`/Users/jemy/Documents/qiniu.mp4`到空间`if-pbl`里面，并且指定指定的上传入口
 
 ```
 $ qshell fput if-pbl 2015/01/18/qiniu.mp4 /Users/jemy/Documents/qiniu.mp4 http://up.qiniu.com
@@ -59,6 +59,15 @@ $ qshell fput if-pbl 2015/01/18/qiniu.mp4 /Users/jemy/Documents/qiniu.mp4 http:/
 
 输出：
 ```
+Put file /Users/jemy/Documents/qiniu.mp4 => if-pbl : 2015/01/18/qiniu.mp4 ( lhsawSRA9-0L8b0s-cXmojaMhGqn ) success!
+Last time: 8.38 s, Average Speed: 3048.7 KB/s
+```
+
+4. 覆盖上传 `qiniu.mp4' 到空间`if-pbl`
+```
+$ qshell fput if-put 2015/01/18/qiniu.mp4 /Users/jemy/Documents/qiniu.mp4 true
+```
+输出：
 Put file /Users/jemy/Documents/qiniu.mp4 => if-pbl : 2015/01/18/qiniu.mp4 ( lhsawSRA9-0L8b0s-cXmojaMhGqn ) success!
 Last time: 8.38 s, Average Speed: 3048.7 KB/s
 ```
