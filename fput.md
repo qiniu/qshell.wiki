@@ -63,7 +63,7 @@ Put file /Users/jemy/Documents/qiniu.mp4 => if-pbl : 2015/01/18/qiniu.mp4 ( lhsa
 Last time: 8.38 s, Average Speed: 3048.7 KB/s
 ```
 
-4. 覆盖上传 `qiniu.mp4' 到空间`if-pbl`
+4.覆盖上传 `qiniu.mp4' 到空间`if-pbl`
 ```
 $ qshell fput if-put 2015/01/18/qiniu.mp4 /Users/jemy/Documents/qiniu.mp4 true
 ```
