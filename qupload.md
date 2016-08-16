@@ -49,7 +49,7 @@ qshell qupload [<ThreadCount>] <LocalUploadConfig>
 
 |参数名|描述|可选参数|
 |-----------|------------|------------|
-|src_dir|本地同步路径，为全路径格式，程序将同步该目录下面所有的文件|N|
+|src_dir|本地同步路径，为全路径格式，程序将同步该目录下面所有的文件；在Windows系统下面使用的时候，注意`dest_dir`的设置遵循`D:\\jemy\\backup`这种方式。也就是路径里面的`\`要有两个（`\\`）|N|
 |access_key|七牛账号对应的AccessKey|N|
 |secret_key|七牛账号对应的SecretKey|N|
 |bucket|同步数据的目标空间名称，可以为公开空间或私有空间|N|
@@ -70,9 +70,7 @@ qshell qupload [<ThreadCount>] <LocalUploadConfig>
 |log_level|上传日志输出级别，可选值为`debug`,`info`,`warn`,`error`,默认`info`|Y|
 |log_file|上传日志的输出文件，可选值为`stdout`,`stderr`,`本地日志文件名`，默认`stdout`|Y|
 
-**备注：**
-* 可选参数可以根据个人需要设置，不使用时不必写在配置文件中
-* 在Windows系统下面使用的时候，注意`dest_dir`的设置遵循`D:\\jemy\\backup`这种方式。也就是路径里面的`\`要有两个（`\\`）。
+**备注：可选参数可以根据个人需要设置，不使用时不必写在配置文件中**
 
 **关于`up_host`的可选值(一般不需要自己设置，默认的效果即是最好的！！！)：**
 
