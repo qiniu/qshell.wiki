@@ -149,7 +149,7 @@ qshell qupload [<ThreadCount>] <LocalUploadConfig>
 
 **想要同步本地文件到七牛，最简单的方式**
 
-> 注意: 如果系统是WINDOWS的话，"src_dir" 的参数应该是 "D:\\jemy\\Temp7"
+> 注意: 如果系统是WINDOWS的话，`"src_dir"` 的参数应该是 `"D:\\jemy\\Temp7"`
 
 ```
 {
