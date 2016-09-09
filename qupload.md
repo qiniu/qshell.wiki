@@ -54,7 +54,7 @@ qshell qupload [<ThreadCount>] <LocalUploadConfig>
 |secret_key|七牛账号对应的SecretKey|N|
 |bucket|同步数据的目标空间名称，可以为公开空间或私有空间|N|
 |file_list|待同步文件列表，该文件列表内容必须是相对于`src_dir`的文件相对路径列表，可以不指定，程序将自动获取`src_dir`下面的文件列表。|Y|
-|zone|空间所属的区域位置，可选值为`nb`，`bc`和`aws`，默认为`nb`|Y|
+|zone|空间所属的区域位置，可选值为`nb`，`bc`和`na0`，默认为`nb`|Y|
 |up_host|上传域名，可选设置，默认为 http://up.qiniu.com|Y|
 |ignore_dir|保存文件在七牛空间时，使用的文件名是否忽略本地路径，默认为false|Y|
 |key_prefix|在保存文件在七牛空间时，使用的文件名的前缀，默认为空字符串|Y|
