@@ -40,7 +40,7 @@ qshell qdownload [<ThreadCount>] <LocalDownloadConfig>
 |prefix|文件的前缀，默认为空|Y|
 |suffix|文件的后缀，默认为空|Y|
 |referer|如果开启防盗链的话，可能需要添加允许访问的Referer头部|Y|
-|zone|空间所在的机房，支持`nb`,`bc`,`aws`，默认`nb`|Y|
+|zone|空间所在的机房，支持`nb`,`bc`,`na0`，默认`nb`|Y|
 
 #示例
 需要同步空间`qdisk`中的所有以`movies/`开头，并以`.mp4`结尾的文件到本地路径`/Users/jemy/Temp7/backup`下面：
