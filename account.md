@@ -22,7 +22,7 @@ qshell account <Your AccessKey> <Your SecretKey> <Zone>
 |--------|--------|
 |AccessKey|七牛账号对应的AccessKey [获取](https://portal.qiniu.com/setting/key)|
 |SecretKey|七牛账号对应的SecretKey [获取](https://portal.qiniu.com/setting/key)|
-|Zone|七牛账号所在的机房，可选值为`aws`,`nb`和`bc`，默认为`nb`|
+|Zone|七牛账号所在的机房，可选值为`nb`,`bc`,`na0`，默认为`nb`|
 
 #示例
 
