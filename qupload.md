@@ -90,7 +90,7 @@ qshell qupload [<ThreadCount>] <LocalUploadConfig>
 
 如果你需要使用加速上传，则使用如下的`up_host`：
 
- |up_host|zone|机房|
+|up_host|zone|机房|
 |---|---|---|
 |http://upload.qiniu.com|不设置|华东机房|
 |http://upload.qiniu.com|nb|华东机房|
