@@ -76,12 +76,27 @@ qshell qupload [<ThreadCount>] <LocalUploadConfig>
 
 在选择`up_host`的时候，可以参考如下选项，另外在上传之前，可以用`ping`来测试一下所选择的域名来判断当前的网络情况。
 
-|场景|值|
-|------|-------|
-|国内CDN加速上传（网络不佳的情况下）| http://upload.qiniu.com |
-|国内常规上传| http://up.qiniu.com |
-|海外上传到国内| http://up.qiniug.com |
-|默认，不设置| http://up.qiniu.com |
+默认情况下，`up_host` 为 `zone` 所指定机房的源站域名，如果`zone`不指定，则默认为`华东机房`。
+
+`up_host`默认值和`zone`的关系：
+
+|up_host|zone|机房|
+|---|---|---|
+|http://up.qiniu.com|不设置|华东机房|
+|http://up.qiniu.com|nb|华东机房|
+|http://up-z1.qiniu.com|bc|华北机房|
+|http://up-z2.qiniu.com|hn|华南机房|
+|http://up-na0.qiniu.com|na0|北美机房|
+
+如果你需要使用加速上传，则使用如下的`up_host`：
+
+ |up_host|zone|机房|
+|---|---|---|
+|http://upload.qiniu.com|不设置|华东机房|
+|http://upload.qiniu.com|nb|华东机房|
+|http://upload-z1.qiniu.com|bc|华北机房|
+|http://upload-z2.qiniu.com|hn|华南机房|
+|http://upload-na0.qiniu.com|na0|北美机房|
 
 **关于`check_exists`，`overwrite`，`check_hash`，`check_size`的关系**
 
