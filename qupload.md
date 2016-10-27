@@ -72,9 +72,7 @@ qshell qupload [<ThreadCount>] <LocalUploadConfig>
 
 **备注：可选参数可以根据个人需要设置，不使用时不必写在配置文件中**
 
-**关于`up_host`的可选值(一般不需要自己设置，默认的效果即是最好的！！！)：**
-
-在选择`up_host`的时候，可以参考如下选项，另外在上传之前，可以用`ping`来测试一下所选择的域名来判断当前的网络情况。
+**关于`up_host`和`zone`的值：**
 
 默认情况下，`up_host` 为 `zone` 所指定机房的源站域名，如果`zone`不指定，则默认为`华东机房`。
 
@@ -88,7 +86,7 @@ qshell qupload [<ThreadCount>] <LocalUploadConfig>
 |http://up-z2.qiniu.com|hn|华南机房|
 |http://up-na0.qiniu.com|na0|北美机房|
 
-如果你需要使用加速上传，则使用如下的`up_host`：
+如果你需要使用加速上传，则配置文件里面使用如下的`up_host`和`zone`：
 
 |up_host|zone|机房|
 |---|---|---|
