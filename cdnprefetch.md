@@ -11,7 +11,7 @@ qshell cdnprefetch <UrlListFile>
 |UrlListFile|需要进行预取的文件访问外链列表，每行一个访问外链|
 
 #示例
-比如我们有如下内容的文件，需要刷新里面的外链
+比如我们有如下内容的文件，需要预取里面的外链
 
 ```
 http://if-pbl.qiniudn.com/hello1.txt
