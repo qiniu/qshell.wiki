@@ -1,8 +1,8 @@
 #简介
-`batchrefresh`命令用来根据指定的文件访问列表来批量更新CDN的缓存。
+`cdnrefresh`命令用来根据指定的文件访问列表来批量更新CDN的缓存。
 #格式
 ```
-qshell batchrefresh <UrlListFile>
+qshell cdnrefresh <UrlListFile>
 ```
 #参数
 
@@ -24,7 +24,7 @@ http://if-pbl.qiniudn.com/hello7.txt
 ```
 
 ```
-$ qshell batchrefresh torefresh.txt
+$ qshell cdnrefresh torefresh.txt
 ```
 
 就可以刷新文件`torefresh.txt`中的访问外链了。
